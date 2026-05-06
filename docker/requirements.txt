@@ -1,0 +1,9 @@
+dbt-postgres==1.7.0
+apache-airflow-providers-postgres
+apache-airflow-providers-slack
+pandas
+sqlalchemy
+psycopg2-binary
+kaggle
+python-dotenv
+streamlit
